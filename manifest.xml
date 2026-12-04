@@ -1,7 +1,17 @@
-<manifest version="8.0" type="device" target-level="7">
+<manifest version="8.0" type="device" target-level="8">
+    <hal format="hidl">
+        <name>android.hardware.audio</name>
+        <transport>hwbinder</transport>
+        <fqname>@7.1::IDevicesFactory/default</fqname>
+    </hal>
+    <hal format="hidl">
+        <name>android.hardware.audio.effect</name>
+        <transport>hwbinder</transport>
+        <fqname>@7.0::IEffectsFactory/default</fqname>
+    </hal>
     <hal format="aidl">
         <name>android.hardware.camera.provider</name>
-        <version>3</version>
+        <version>2</version>
         <fqname>ICameraProvider/internal/0</fqname>
     </hal>
     <hal format="aidl">
@@ -70,7 +80,7 @@
     </hal>
     <hal format="aidl">
         <name>android.hardware.soundtrigger3</name>
-        <version>2</version>
+        <version>1</version>
         <fqname>ISoundTriggerHw/default</fqname>
     </hal>
     <hal format="aidl">
@@ -194,12 +204,4 @@
         <name>vendor.tsa.hdcp</name>
         <fqname>IHDCPInterface/default</fqname>
     </hal>
-   <hal format="aidl">
-       <name>com.motorola.hardware.biometric.fingerprint</name>
-       <version>2</version>
-       <interface>
-         <name>IMotoFingerPrint</name>
-         <instance>default</instance>
-       </interface>
-   </hal>
 </manifest>
