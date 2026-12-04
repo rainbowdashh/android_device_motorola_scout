@@ -39,15 +39,11 @@ lib_fixups: lib_fixups_user_type = {
         'vendor.mediatek.hardware.apuware.xrp-V1-ndk',
         'vendor.mediatek.hardware.apuware.utils-V1-ndk',
         'vendor.mediatek.hardware.apuware.apusys-V5-ndk',
-        'vendor.mediatek.hardware.videotelephony-V1-ndk.so',
+        'vendor.mediatek.hardware.videotelephony-V1-ndk',
     ): lib_fixup_vendor_suffix,
 }
 
 blob_fixups: blob_fixups_user_type = {
-    'system_ext/priv-app/ImsService/ImsService.apk': blob_fixup()
-        .apktool_patch('patches/ImsService/'),
-    'system_ext/priv-app/MtkGbaService/MtkGbaService.apk': blob_fixup()
-        .apktool_patch('patches/GbaService'),
     'system_ext/lib64/libimsma.so': blob_fixup()
         .replace_needed('libsink.so', 'libsink-mtk.so'),
     'system_ext/lib64/libsink-mtk.so': blob_fixup()
@@ -79,9 +75,9 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/lib64/hw/android.hardware.soundtrigger3-impl.so': blob_fixup()
         .replace_needed('android.media.audio.common.types-V5-ndk.so', 'android.media.audio.common.types-V3-ndk.so')
         .replace_needed('libaudio_aidl_conversion_common_ndk.so', 'libaudio_aidl_conversion_common_ndk_prebuilt.so'),
-    'vendor/lib64/hw/audio.primary.mt6893.so': blob_fixup()
+    'vendor/lib64/hw/audio.primary.mt6878.so': blob_fixup()
         .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so'),
-    'vendor/lib64/mt6893/libneuron_adapter_mgvi.so': blob_fixup()
+    'vendor/lib64/mt6878/libneuron_adapter_mgvi.so': blob_fixup()
         .clear_symbol_version('AHardwareBuffer_allocate')
         .clear_symbol_version('AHardwareBuffer_createFromHandle')
         .clear_symbol_version('AHardwareBuffer_describe')
@@ -105,10 +101,10 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/lib64/libcam.utils.sensorprovider.so': blob_fixup()
         .replace_needed('android.hardware.sensors-V2-ndk.so', 'android.hardware.sensors-V3-ndk.so'),
     (
-        'vendor/bin/hw/android.hardware.graphics.allocator-V2-service-mediatek',
-        'vendor/lib64/egl/mt6893/libGLES_mali.so',
-        'vendor/lib64/hw/mt6893/android.hardware.graphics.allocator-V2-mediatek.so',
-        'vendor/lib64/hw/mt6893/mapper.mediatek.so',
+        'vendor/bin/hw/mt6878/android.hardware.graphics.allocator-V2-service-mediatek.mt6878',
+        'vendor/lib64/egl/mt6878/libGLES_mali.so',
+        'vendor/lib64/hw/mt6878/android.hardware.graphics.allocator-V2-mediatek.so',
+        'vendor/lib64/hw/mt6878/mapper.mediatek.so',
         'vendor/lib64/libaimemc.so',
         'vendor/lib64/libcodec2_fsr.so',
         'vendor/lib64/libgpud.so',
@@ -119,7 +115,7 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/lib64/vendor.mediatek.hardware.pq_aidl-V7-ndk.so': blob_fixup()
         .replace_needed('android.hardware.graphics.common-V4-ndk.so', 'android.hardware.graphics.common-V7-ndk.so'),
     (
-        'vendor/lib64/hw/hwcomposer.mt6893.so',
+        'vendor/lib64/hw/hwcomposer.mtk_common.so',
         'vendor/lib64/hw/vendor.mediatek.hardware.pq_aidl-impl.so',
         'vendor/lib64/libpqxmlparser.so',
         'vendor/lib64/librt_extamp_intf.so',
@@ -133,11 +129,8 @@ blob_fixups: blob_fixups_user_type = {
         .clear_symbol_version('AHardwareBuffer_lockPlanes')
         .clear_symbol_version('AHardwareBuffer_release')
         .clear_symbol_version('AHardwareBuffer_unlock'),
-    'vendor/lib64/libgpu_aux.so': blob_fixup()
-        .sig_replace('f3 03 00 aa e8 07 00 f9 22 24 00 94', 'f3 03 00 aa e8 07 00 f9 1f 20 03 d5')
-        .sig_replace('f4 4f 42 a9 f6 57 41 a9 fd 7b c3 a8 92 23 00 14', 'f4 4f 42 a9 f6 57 41 a9 fd 7b c3 a8 c0 03 5f d6'),
     (
-        'vendor/lib64/hw/audio.primary.mt6893.so',
+        'vendor/lib64/hw/audio.primary.mt6878.so',
         'vendor/lib64/android.hardware.bluetooth.audio-impl-mediatek.so',
         'vendor/lib64/libbluetooth_audio_session_aidl_mtk.so',
     ): blob_fixup()
@@ -150,7 +143,6 @@ module = ExtractUtilsModule(
     blob_fixups=blob_fixups,
     lib_fixups=lib_fixups,
     namespace_imports=namespace_imports,
-    add_firmware_proprietary_file=True,
 )
 
 if __name__ == '__main__':
