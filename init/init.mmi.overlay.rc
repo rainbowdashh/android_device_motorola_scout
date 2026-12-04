@@ -1,21 +1,10 @@
-# NFC ST21NFC
 on property:ro.vendor.hw.dualsim=true
    setprop persist.vendor.radio.multisim.config dsds
 
 on property:ro.vendor.hw.dualsim=false
    setprop persist.vendor.radio.multisim.config ""
 
-import /vendor/etc/init/hw/init.vendor.st21nfc.rc
-import /vendor/etc/init/android.hardware.nfc@1.2-service.st.rc
-
 on early-init
-   insmod /vendor/lib/modules/mmi_sys_temp.ko
-   insmod /vendor/lib/modules/aw883xx_dlkm.ko
-   insmod /vendor/lib/modules/exfat.ko
-   insmod /vendor/lib/modules/bq25980_mmi.ko
-   insmod /vendor/lib/modules/cps_wls_charger_4038.ko
-   insmod /vendor/lib/modules/mm8013c_battery.ko
-   insmod /vendor/lib/modules/aw862x_v.ko
    insmod /vendor/lib/modules/goodix_fod_mmi_u.ko
 
 on property:init.svc.fuelgauged=running
@@ -24,9 +13,6 @@ on property:init.svc.fuelgauged=running
 on property:init.svc.fuelgauged_nvram=running
    stop fuelgauged_nvram
 
-on property:ro.vendor.hw.nfc=ese_st
-   insmod /vendor/lib/modules/st54nfc.ko
-   insmod /vendor/lib/modules/st54spi.ko
 on property:ro.vendor.hw.nfc=nq
    insmod /vendor/lib/modules/nxp_i2c.ko
    wait /dev/nq-nci
@@ -41,10 +27,6 @@ on property:ro.vendor.hw.nfc=ese_nq
    wait /dev/p73
    chown secure_element secure_element /dev/p73
    chmod 0666 /dev/p73
-
-
-on property:ro.build.type=userdebug
-    insmod /vendor/lib/modules/watchdogtest.ko
 
 on post-fs-data
     # calibration
@@ -225,7 +207,7 @@ on property:sys.boot_completed=1
    write /sys/class/power_supply/charger/moisture_detected 1
 
 on fs
-   exec_background u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules mmi_relay touchscreen_u_mmi goodix_brl_u_mmi sensors_class sx937x_sar
+   exec_background u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules mmi_relay touchscreen_u_mmi goodix_brl_u_mmi focaltech_touch_v3_u_mmi eswin_riv_u_mmi mmi_stow sensors_class sx937x_sar
 
 # camera eeprom calibration
 on property:sys.boot_completed=1
