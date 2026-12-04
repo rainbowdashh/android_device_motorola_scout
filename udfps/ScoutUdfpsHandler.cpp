@@ -21,11 +21,11 @@
 
 enum HBM_STATE { OFF = 0, ON = 2 };
 
-class LyriqUdfpsHandler : public UdfpsHandler {
+class ScoutUdfpsHandler : public UdfpsHandler {
   public:
-    LyriqUdfpsHandler() : mCard0Fd(-1) {}
+    ScoutUdfpsHandler() : mCard0Fd(-1) {}
 
-    ~LyriqUdfpsHandler() override {
+    ~ScoutUdfpsHandler() override {
         if (mCard0Fd >= 0) {
             close(mCard0Fd);
             mCard0Fd = -1;
@@ -35,7 +35,7 @@ class LyriqUdfpsHandler : public UdfpsHandler {
     void init(fingerprint_device_t* device) override {
         mDevice = device;
 
-        LOG(INFO) << "Lyriq UDFPS handler initialized";
+        LOG(INFO) << "Scout UDFPS handler initialized";
     }
 
     void onFingerDown(uint32_t x, uint32_t y, float minor, float major) override {
@@ -141,7 +141,7 @@ class LyriqUdfpsHandler : public UdfpsHandler {
                 for (int i = 0; i < resources->count_crtcs; ++i) {
                     drmModeCrtcPtr crtc = drmModeGetCrtc(mCard0Fd, resources->crtcs[i]);
                     if (crtc) {
-                        // Lyriq's built-in display is 1080 x 2400.
+                        // Scout's built-in display is 1080 x 2400.
                         at144Hz = crtc->mode_valid && crtc->mode.hdisplay == 1080 &&
                                   crtc->mode.vdisplay == 2400 &&
                                   crtc->mode.vrefresh >= 143 && crtc->mode.vrefresh <= 145;
@@ -213,7 +213,7 @@ class LyriqUdfpsHandler : public UdfpsHandler {
 };
 
 static UdfpsHandler* create_handler() {
-    return new LyriqUdfpsHandler();
+    return new ScoutUdfpsHandler();
 }
 
 static void destroy_handler(UdfpsHandler* handler) {

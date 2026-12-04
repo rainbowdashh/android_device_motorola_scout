@@ -5,7 +5,7 @@
 //
 
 runtime_resource_overlay {
-    name: "FrameworkOverlayLyriq",
+    name: "FrameworkOverlayScout",
     resource_dirs: ["res"],
     vendor: true,
 }

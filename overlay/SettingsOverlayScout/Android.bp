@@ -4,7 +4,7 @@
 //
 
 runtime_resource_overlay {
-    name: "SettingsOverlayLyriq",
+    name: "SettingsOverlayScout",
     theme: "SettingsOverlay",
     certificate: "platform",
     product_specific: true,

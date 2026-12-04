@@ -4,8 +4,6 @@
 //
 
 runtime_resource_overlay {
-    name: "SystemUIOverlayLyriq",
-    theme: "SystemUIOverlay",
-    certificate: "platform",
-    product_specific: true,
+    name: "CarrierConfigOverlayScout",
+    vendor: true,
 }

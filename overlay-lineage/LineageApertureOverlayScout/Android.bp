@@ -5,6 +5,6 @@
 //
 
 runtime_resource_overlay {
-    name: "LineageApertureOverlayLyriq",
+    name: "LineageApertureOverlayScout",
     product_specific: true,
 }

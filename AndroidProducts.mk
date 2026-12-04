@@ -5,4 +5,4 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_lyriq.mk
+    $(LOCAL_DIR)/lineage_scout.mk

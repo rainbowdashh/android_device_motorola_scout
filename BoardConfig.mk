@@ -4,7 +4,7 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-DEVICE_PATH := device/motorola/lyriq
+DEVICE_PATH := device/motorola/scout
 KERNEL_PATH := $(DEVICE_PATH)-kernels
 
 # A/B
@@ -36,7 +36,7 @@ TARGET_2ND_CPU_ABI2 := armeabi
 TARGET_2ND_CPU_VARIANT_RUNTIME := cortex-a55
 
 # Bootloader
-TARGET_BOOTLOADER_BOARD_NAME := lyriq
+TARGET_BOOTLOADER_BOARD_NAME := scout
 TARGET_NO_BOOTLOADER := true
 
 # Display
@@ -75,7 +75,7 @@ BOARD_KERNEL_CMDLINE += androidboot.bootdevice=11270000.ufshci
 
 TARGET_KERNEL_DEVICE := mgk_64_k66
 TARGET_KERNEL_DIR := $(KERNEL_PATH)/6.6
-TARGET_KERNEL_PLATFORM_SOURCE := motorola_lyriq
+TARGET_KERNEL_PLATFORM_SOURCE := motorola_scout
 TARGET_PROVIDES_STATIC_MODULE_LISTS := true
 
 BOARD_KERNEL_MODULE_DIR := $(TARGET_KERNEL_DIR)
@@ -224,4 +224,4 @@ WIFI_HAL_INTERFACE_COMBINATIONS += ,{{{STA}, 1}, {{NAN}, 1}}
 WIFI_HIDL_UNIFIED_SUPPLICANT_SERVICE_RC_ENTRY := true
 
 # Inherit the proprietary files
-include vendor/motorola/lyriq/BoardConfigVendor.mk
+include vendor/motorola/scout/BoardConfigVendor.mk

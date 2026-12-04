@@ -4,8 +4,9 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-          package="com.android.carrierconfig.overlay.lyriq">
-    <overlay android:targetPackage="com.android.carrierconfig"
+    package="com.android.settings.overlay.scout">
+    <application android:hasCode="false" />
+    <overlay android:targetPackage="com.android.settings"
              android:isStatic="true"
              android:priority="1" />
 </manifest>

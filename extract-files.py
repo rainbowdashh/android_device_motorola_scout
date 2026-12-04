@@ -21,7 +21,7 @@ from extract_utils.main import (
 )
 
 namespace_imports = [
-    'device/motorola/lyriq',
+    'device/motorola/scout',
     'hardware/mediatek',
     'hardware/mediatek/libmtkperf_client',
     'hardware/mediatek/libion_mtk',
@@ -145,7 +145,7 @@ blob_fixups: blob_fixups_user_type = {
 }  # fmt: skip
 
 module = ExtractUtilsModule(
-    'lyriq',
+    'scout',
     'motorola',
     blob_fixups=blob_fixups,
     lib_fixups=lib_fixups,
