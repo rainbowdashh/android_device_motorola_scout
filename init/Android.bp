@@ -5,8 +5,8 @@
 //
 
 prebuilt_etc {
-    name: "fstab.mt6893",
-    src: "fstab.mt6893",
+    name: "fstab.mt6878",
+    src: "fstab.mt6878",
     vendor: true,
 }
 
@@ -18,15 +18,15 @@ prebuilt_etc {
 }
 
 prebuilt_etc {
-    name: "init.mt6893.power.rc",
-    src: "init.mt6893.power.rc",
+    name: "init.mt6878.power.rc",
+    src: "init.mt6878.power.rc",
     relative_install_path: "init/hw",
     vendor: true,
 }
 
 prebuilt_etc {
-    name: "init.recovery.mt6893.rc",
-    src: "init.recovery.mt6893.rc",
+    name: "init.recovery.mt6878.rc",
+    src: "init.recovery.mt6878.rc",
     relative_install_path: "init",
     recovery: true,
 }
@@ -46,8 +46,8 @@ prebuilt_etc {
 }
 
 prebuilt_etc {
-    name: "init.mt6893.rc",
-    src: "init.mt6893.rc",
+    name: "init.mt6878.rc",
+    src: "init.mt6878.rc",
     relative_install_path: "init/hw",
     vendor: true,
 }
@@ -74,8 +74,8 @@ prebuilt_etc {
 }
 
 prebuilt_etc {
-    name: "ueventd.mt6893.rc",
+    name: "ueventd.mt6878.rc",
     filename: "ueventd.rc",
-    src: "ueventd.mt6893.rc",
+    src: "ueventd.mt6878.rc",
     vendor: true,
 }

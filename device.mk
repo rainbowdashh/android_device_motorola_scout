@@ -170,20 +170,20 @@ PRODUCT_COPY_FILES += \
 
 # Init
 PRODUCT_PACKAGES += \
-    fstab.mt6893 \
+    fstab.mt6878 \
     init.connectivity.rc \
     init.mmi.rc \
     init.mmi.overlay.rc \
-    init.recovery.mt6893.rc \
-    init.mt6893.usb.rc \
-    init.mt6893.rc \
+    init.recovery.mt6878.rc \
+    init.mt6878.usb.rc \
+    init.mt6878.rc \
     init.mtkgki.rc \
     init.project.rc \
     init.sensor_2_0.rc \
-    ueventd.mt6893.rc
+    ueventd.mt6878.rc
 
 PRODUCT_COPY_FILES += \
-    $(DEVICE_PATH)/init/fstab.mt6893:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/first_stage_ramdisk/fstab.mt6893
+    $(DEVICE_PATH)/init/fstab.mt6878:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/first_stage_ramdisk/fstab.mt6878
 
 # Health
 PRODUCT_PACKAGES += \
@@ -260,7 +260,7 @@ PRODUCT_PACKAGES += \
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
 
 # Platform
-TARGET_BOARD_PLATFORM := mt6893
+TARGET_BOARD_PLATFORM := mt6878
 
 # Power
 PRODUCT_PACKAGES += \
@@ -270,7 +270,7 @@ PRODUCT_PACKAGES += \
 $(call soong_config_set_bool,libmtkperf_client,powerhalwrap_aidl,true)
 
 PRODUCT_PACKAGES += \
-    init.mt6893.power.rc
+    init.mt6878.power.rc
 
 PRODUCT_PACKAGES += \
     libmtkperf_client_vendor
