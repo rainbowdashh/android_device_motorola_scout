@@ -159,7 +159,7 @@
          the framework from using higher refresh rates, even if display modes with higher refresh
          rates are available from hardware composer. Only has an effect if the value is
          non-zero. -->
-    <integer name="config_defaultPeakRefreshRate">144</integer>
+    <integer name="config_defaultPeakRefreshRate">120</integer>
     <!-- Control whether the always on display mode is available. This should only be enabled on
          devices where the display has been tuned to be power efficient in DOZE and/or DOZE_SUSPEND
          states. -->
@@ -222,7 +222,7 @@
 
          @see https://www.w3.org/TR/SVG/paths.html#PathData
          -->
-    <string name="config_mainBuiltInDisplayCutout" translatable="false">M 36,0 L -36,0 L -26,106 L 26,106 Z</string>
+    <string name="config_mainBuiltInDisplayCutout" translatable="false">M -45,0 L 45,0 L 45,128 L -45,128 Z</string>
     <!-- Controls whether the display spaces should be allowed to rotate to 180 degrees. -->
     <bool name="config_allowAllRotations">true</bool>
     <!-- Whether this device is supporting the software microphone toggle -->
