@@ -963,6 +963,7 @@ vendor/lib64/mt6878/libcam.hal3a.so;SYMLINK=vendor/lib64/libcam.hal3a.so
 vendor/lib64/mt6878/libcam.hal3a.utils.so;SYMLINK=vendor/lib64/libcam.hal3a.utils.so
 vendor/lib64/mt6878/libcam.hal3a.v3.lsctbl.v4l2.so;SYMLINK=vendor/lib64/libcam.hal3a.v3.lsctbl.v4l2.so
 vendor/lib64/mt6878/libcam.hal3a.v3.nvram.v4l2.so;SYMLINK=vendor/lib64/libcam.hal3a.v3.nvram.v4l2.so
+vendor/lib64/mt6878/libccd.so;SYMLINK=vendor/lib64/libccd.so
 vendor/lib64/mt6878/libcam.halisp.TuningDataProvider.so;SYMLINK=vendor/lib64/libcam.halisp.TuningDataProvider.so
 vendor/lib64/mt6878/libcam.halisp.TuningDataProviderFactory.so;SYMLINK=vendor/lib64/libcam.halisp.TuningDataProviderFactory.so
 vendor/lib64/mt6878/libcam.halisp.utils.so;SYMLINK=vendor/lib64/libcam.halisp.utils.so
