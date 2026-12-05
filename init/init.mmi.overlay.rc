@@ -79,7 +79,14 @@ on property:vendor.qti.nfc.chipid=0xc1 && property:ro.vendor.hw.radio=ROW && pro
 on property:vendor.qti.nfc.chipid=0xc1 && property:ro.vendor.hw.radio=JAPAN && property:persist.vendor.nfc.config_file_name=libnfc-nxp-SN220P.conf
     start vendor.nfc_hal_service
 
+on property:ro.vendor.hw.nfc=ese_nq && property:persist.vendor.nfc.config_file_name=libnfc-nxp-SN220T.conf
+    start vendor.nfc_hal_service
+
+on property:ro.vendor.hw.nfc=ese_nq && property:persist.vendor.nfc.config_file_name=libnfc-nxp-SN220U.conf
+    start vendor.nfc_hal_service
+
 service vendor.nfc_hal_service /vendor/bin/hw/android.hardware.nfc-service.nxp
+    interface aidl android.hardware.nfc.INfc/default
     override
     class early_hal
     user nfc
@@ -103,6 +110,7 @@ service vendor.modem-rfs-sh /vendor/bin/init.mmi.modem-rfs.sh loop 600
     oneshot
 
 on late-init
+    exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules aw862xx
     #moto algo params
     chmod 0660 /sys/bus/platform/drivers/mtk_nanohub/algo_params
     chown system system /sys/bus/platform/drivers/mtk_nanohub/algo_params

@@ -737,6 +737,8 @@ vendor/etc/libese-nxp.conf
 vendor/etc/libnfc-nci.conf
 vendor/etc/libnfc-nxp-SN220E.conf
 vendor/etc/libnfc-nxp-SN220P.conf
+vendor/etc/libnfc-nxp-SN220T.conf
+vendor/etc/libnfc-nxp-SN220U.conf
 vendor/etc/libnfc-nxp.conf
 
 # NVRAM
@@ -899,6 +901,7 @@ vendor/etc/init/init.thermal_core.rc
 vendor/etc/mpe.conf
 
 # Vibrator (firmware)
+vendor/firmware/aw862xx_haptic.bin
 
 # VPU
 vendor/lib64/libmvpu_wrapper.so
