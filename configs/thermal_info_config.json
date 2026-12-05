@@ -3,7 +3,7 @@
         {
             "Name": "CPU",
             "Type": "CPU",
-            "ZoneName": "mtktscpu",
+            "ZoneName": "soc_max",
             "HotThreshold": [
                 "NaN",
                 "NaN",
@@ -19,7 +19,7 @@
         {
             "Name": "GPU",
             "Type": "GPU",
-            "ZoneName": "mtktscpu",
+            "ZoneName": "gpu",
             "HotThreshold": [
                 "NaN",
                 "NaN",
@@ -35,7 +35,7 @@
         {
             "Name": "BATTERY",
             "Type": "BATTERY",
-            "ZoneName": "mtktsbattery",
+            "ZoneName": "battery",
             "HotThreshold": [
                 "NaN",
                 "NaN",
@@ -51,7 +51,7 @@
         {
             "Name": "SKIN",
             "Type": "SKIN",
-            "ZoneName": "mtktsAP",
+            "ZoneName": "ap_ntc",
             "HotThreshold": [
                 "NaN",
                 43.0,
@@ -67,7 +67,7 @@
         {
             "Name": "POWER_AMPLIFIER",
             "Type": "POWER_AMPLIFIER",
-            "ZoneName": "mtktsbtsmdpa",
+            "ZoneName": "ltepa_ntc",
             "HotThreshold": [
                 "NaN",
                 "NaN",
@@ -83,23 +83,7 @@
         {
             "Name": "NPU",
             "Type": "NPU",
-            "ZoneName": "mtktscpu",
-            "HotThreshold": [
-                "NaN",
-                "NaN",
-                "NaN",
-                85.0,
-                90.0,
-                100.0,
-                117.0
-            ],
-            "VrThreshold": "NaN",
-            "Multiplier": 0.001
-        },
-        {
-            "Name": "TPU",
-            "Type": "TPU",
-            "ZoneName": "mtktscpu",
+            "ZoneName": "apu",
             "HotThreshold": [
                 "NaN",
                 "NaN",
@@ -115,7 +99,7 @@
         {
             "Name": "SOC",
             "Type": "SOC",
-            "ZoneName": "mtktscpu",
+            "ZoneName": "soc_max",
             "HotThreshold": [
                 "NaN",
                 "NaN",
