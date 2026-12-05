@@ -343,6 +343,7 @@ vendor/lib64/vendor.mediatek.hardware.camera.security@1.0.so
 vendor/lib64/vendor.mediatek.hardware.power@2.0.so
 
 # Camera configs
+vendor/etc/ArcCustomParams.json
 vendor/etc/arcsoft_calibration_u_dc.bin
 vendor/etc/camera/vidhance.lic
 vendor/etc/camera/vidhance_calibration
@@ -351,6 +352,7 @@ vendor/etc/vhw.xml
 
 # Camera firmware
 vendor/firmware/lib3a.ccu
+vendor/firmware/mot_tele_dw9784.prog
 
 # Charger firmware
 
@@ -947,7 +949,22 @@ vendor/lib64/mt6878/libfeature.vsdof.fd_info_provider.so;SYMLINK=vendor/lib64/li
 vendor/lib64/mt6878/libfeature.vsdof.nvram_provider.so;SYMLINK=vendor/lib64/libfeature.vsdof.nvram_provider.so
 vendor/lib64/mt6878/libfeature.vsdof.ot_info_provider.so;SYMLINK=vendor/lib64/libfeature.vsdof.ot_info_provider.so
 vendor/lib64/mt6878/libfeaturepolicy_dbhandler.so;SYMLINK=vendor/lib64/libfeaturepolicy_dbhandler.so
+vendor/lib64/mt6878/libimgsys_adl.so;SYMLINK=vendor/lib64/libimgsys_adl.so
+vendor/lib64/mt6878/libimgsys_custom.so;SYMLINK=vendor/lib64/libimgsys_custom.so
+vendor/lib64/mt6878/libimgsys_daemon.so;SYMLINK=vendor/lib64/libimgsys_daemon.so
+vendor/lib64/mt6878/libimgsys_dip.so;SYMLINK=vendor/lib64/libimgsys_dip.so
+vendor/lib64/mt6878/libimgsys_drvcommon.so;SYMLINK=vendor/lib64/libimgsys_drvcommon.so
+vendor/lib64/mt6878/libimgsys_gce.so;SYMLINK=vendor/lib64/libimgsys_gce.so
 vendor/lib64/mt6878/libimgsys_main.so;SYMLINK=vendor/lib64/libimgsys_main.so
+vendor/lib64/mt6878/libimgsys_me.so;SYMLINK=vendor/lib64/libimgsys_me.so
+vendor/lib64/mt6878/libimgsys_pqdip.so;SYMLINK=vendor/lib64/libimgsys_pqdip.so
+vendor/lib64/mt6878/libimgsys_system.so;SYMLINK=vendor/lib64/libimgsys_system.so
+vendor/lib64/mt6878/libimgsys_taskhandler.so;SYMLINK=vendor/lib64/libimgsys_taskhandler.so
+vendor/lib64/mt6878/libimgsys_tdrhal.so;SYMLINK=vendor/lib64/libimgsys_tdrhal.so
+vendor/lib64/mt6878/libimgsys_tile.so;SYMLINK=vendor/lib64/libimgsys_tile.so
+vendor/lib64/mt6878/libimgsys_traw.so;SYMLINK=vendor/lib64/libimgsys_traw.so
+vendor/lib64/mt6878/libimgsys_utils.so;SYMLINK=vendor/lib64/libimgsys_utils.so
+vendor/lib64/mt6878/libimgsys_wpe.so;SYMLINK=vendor/lib64/libimgsys_wpe.so
 vendor/lib64/mt6878/liblpnr.so;SYMLINK=vendor/lib64/liblpnr.so
 vendor/lib64/mt6878/libmtkcam.featurepipe.p2g.so;SYMLINK=vendor/lib64/libmtkcam.featurepipe.p2g.so
 vendor/lib64/mt6878/libmtkcam.logicalcaminfoprovider.so;SYMLINK=vendor/lib64/libmtkcam.logicalcaminfoprovider.so
