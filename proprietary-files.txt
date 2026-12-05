@@ -389,6 +389,7 @@ vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB_aov/mt6878/ISP_info.db;M
 
 # Camera firmware
 vendor/firmware/lib3a.ccu
+vendor/firmware/lib3a.ccu_dummy
 vendor/firmware/mot_tele_dw9784.prog
 
 # Charger firmware
@@ -1059,6 +1060,13 @@ vendor/lib64/mt6878/mot_scout_imx896_mipi_raw_milos_IdxMgr.so;SYMLINK=vendor/lib
 vendor/lib64/mt6878/mot_scout_s5k3k1_mipi_raw_IdxMgr.so;SYMLINK=vendor/lib64/mot_scout_s5k3k1_mipi_raw_IdxMgr.so
 vendor/lib64/mt6878/mot_scout_s5kjns_mipi_raw_IdxMgr.so;SYMLINK=vendor/lib64/mot_scout_s5kjns_mipi_raw_IdxMgr.so
 vendor/lib64/mt6878/mot_scout_s5kjns_uw_mipi_raw_IdxMgr.so;SYMLINK=vendor/lib64/mot_scout_s5kjns_uw_mipi_raw_IdxMgr.so
+vendor/lib64/mt6878/mot_scout_gc13a2_mipi_raw_tuning.so;SYMLINK=vendor/lib64/mot_scout_gc13a2_mipi_raw_tuning.so
+vendor/lib64/mt6878/mot_scout_gc32e1_mipi_raw_tuning.so;SYMLINK=vendor/lib64/mot_scout_gc32e1_mipi_raw_tuning.so
+vendor/lib64/mt6878/mot_scout_imx896_mipi_raw_milos_tuning.so;SYMLINK=vendor/lib64/mot_scout_imx896_mipi_raw_milos_tuning.so
+vendor/lib64/mt6878/mot_scout_imx896_mipi_raw_tuning.so;SYMLINK=vendor/lib64/mot_scout_imx896_mipi_raw_tuning.so
+vendor/lib64/mt6878/mot_scout_s5k3k1_mipi_raw_tuning.so;SYMLINK=vendor/lib64/mot_scout_s5k3k1_mipi_raw_tuning.so
+vendor/lib64/mt6878/mot_scout_s5kjns_mipi_raw_tuning.so;SYMLINK=vendor/lib64/mot_scout_s5kjns_mipi_raw_tuning.so
+vendor/lib64/mt6878/mot_scout_s5kjns_uw_mipi_raw_tuning.so;SYMLINK=vendor/lib64/mot_scout_s5kjns_uw_mipi_raw_tuning.so
 vendor/lib64/vendor.mediatek.hardware.apuware.apusys-V3-ndk.so
 vendor/lib64/vendor.mediatek.hardware.audio@7.1.so
 vendor/lib64/vendor.mediatek.hardware.audio@8.1.so
