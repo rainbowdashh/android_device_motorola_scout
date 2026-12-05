@@ -48,6 +48,10 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('libsink.so', 'libsink-mtk.so'),
     'system_ext/lib64/libsink-mtk.so': blob_fixup()
         .add_needed('libaudioclient_shim.so'),
+    'vendor/etc/init/android.hardware.graphics.allocator-V2-service-mediatek.rc': blob_fixup()
+        .regex_replace(r'(?m)(/vendor/bin/hw/android\.hardware\.graphics\.allocator-V2-service-mediatek)$', r'\1.mt6878\n    interface aidl android.hardware.graphics.allocator.IAllocator/default'),
+    'vendor/etc/init/android.hardware.graphics.composer@3.2-service.rc': blob_fixup()
+        .regex_replace(r'(?m)^    class hal animation$', '    class hal animation\n    interface aidl android.hardware.graphics.composer3.IComposer/default'),
     'vendor/bin/mnld': blob_fixup()
         .replace_needed('libmnl.so', 'libmnl-mtk.so'),
     'vendor/lib64/mt6878/libpqconfig.so': blob_fixup()
@@ -72,6 +76,7 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/egl/mt6878/libGLES_mali.so',
         'vendor/lib64/hw/mt6878/android.hardware.graphics.allocator-V2-mediatek.so',
         'vendor/lib64/hw/mt6878/mapper.mediatek.so',
+        'vendor/lib64/hw/mt6878/android.hardware.graphics.mapper@4.0-impl-mediatek.so',
         'vendor/lib64/libaimemc.so',
         'vendor/lib64/libcodec2_fsr.so',
         'vendor/lib64/vendor.mediatek.hardware.pq_aidl-V2-ndk.so',
@@ -80,8 +85,10 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/vendor.mediatek.hardware.pq_aidl-V7-ndk.so',
     ): blob_fixup()
         .replace_needed('android.hardware.graphics.common-V4-ndk.so', 'android.hardware.graphics.common-V7-ndk.so'),
+    'vendor/lib64/hw/vendor.mediatek.hardware.pq_aidl-impl.so': blob_fixup()
+        .add_needed('libscout_ui_shim.so')
+        .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so'),
     (
-        'vendor/lib64/hw/vendor.mediatek.hardware.pq_aidl-impl.so',
         'vendor/lib64/libpqxmlparser.so',
         'vendor/lib64/librt_extamp_intf.so',
         'vendor/lib64/libsilkybrightnesscore.so'

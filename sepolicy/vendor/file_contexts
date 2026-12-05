@@ -13,6 +13,9 @@
 /mnt/vendor/persist/goodix(/.*)?                                                            u:object_r:vendor_persist_fingerprint_file:s0
 /vendor/bin/hw/android\.hardware\.biometrics\.fingerprint-service\.motorola                 u:object_r:hal_fingerprint_default_exec:s0
 
+# Graphics
+/vendor/lib64/hw/(mt6878/)?android\.hardware\.graphics\.mapper@4\.0-impl-mediatek\.so u:object_r:same_process_hal_file:s0
+
 # Hardware revision
 /data/vendor/hardware_revisions(/.*)? u:object_r:vendor_hardware_revisions_data_file:s0
 

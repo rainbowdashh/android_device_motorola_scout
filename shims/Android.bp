@@ -1,0 +1,8 @@
+// SPDX-License-Identifier: Apache-2.0
+
+cc_library_shared {
+    name: "libscout_ui_shim",
+    vendor: true,
+    srcs: ["GraphicBufferMapper.cpp"],
+    shared_libs: ["libui"],
+}
