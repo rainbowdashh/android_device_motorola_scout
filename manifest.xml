@@ -15,6 +15,11 @@
         <fqname>@4.0::IMapper/default</fqname>
     </hal>
     <hal format="aidl">
+        <name>android.hardware.secure_element</name>
+        <fqname>ISecureElement/SIM1</fqname>
+        <fqname>ISecureElement/SIM2</fqname>
+    </hal>
+    <hal format="aidl">
         <name>android.hardware.camera.provider</name>
         <version>2</version>
         <fqname>ICameraProvider/internal/0</fqname>
