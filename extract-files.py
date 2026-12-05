@@ -73,6 +73,10 @@ blob_fixups: blob_fixups_user_type = {
         .add_needed('liblog.so'),
     'vendor/lib64/lib3a.ae.stat.so': blob_fixup()
         .add_needed('liblog.so'),
+    'vendor/lib64/hw/android.hardware.audio@7.0-impl-mediatek.so': blob_fixup()
+        .replace_needed('android.hardware.audio@7.0-util.so', 'android.hardware.audio@7.0-util-scout.so'),
+    'vendor/lib64/hw/android.hardware.audio@7.1-impl-mediatek.so': blob_fixup()
+        .replace_needed('android.hardware.audio@7.1-util.so', 'android.hardware.audio@7.1-util-scout.so'),
     'vendor/lib64/hw/audio.primary.mt6878.so': blob_fixup()
         .fix_soname()
         .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so')
