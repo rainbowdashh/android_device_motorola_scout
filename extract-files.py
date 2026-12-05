@@ -63,7 +63,18 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('libformatter.so', 'libformatter-mtk.so'),
     'vendor/lib64/hw/android.hardware.soundtrigger3-impl.so': blob_fixup()
         .replace_needed('libaudio_aidl_conversion_common_ndk.so', 'libaudio_aidl_conversion_common_ndk_prebuilt.so'),
+    (
+        'vendor/lib64/hw/audio.r_submix.mt6878.so',
+        'vendor/lib64/hw/sensors.mt6878.so',
+    ): blob_fixup()
+        .fix_soname(),
+    'vendor/lib64/libarmnn_ndk.mtk.vndk.so': blob_fixup()
+        .fix_soname()
+        .add_needed('liblog.so'),
+    'vendor/lib64/lib3a.ae.stat.so': blob_fixup()
+        .add_needed('liblog.so'),
     'vendor/lib64/hw/audio.primary.mt6878.so': blob_fixup()
+        .fix_soname()
         .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so')
         .replace_needed('vendor.mediatek.hardware.bluetooth.audio-V1-ndk.so', 'vendor.mediatek.hardware.bluetooth.audio-V2-ndk.so'),
     ('vendor/lib64/libmtkcam_grallocutils.so', 'vendor/lib64/libmtkcam_grallocutils_aidlv1helper.so'): blob_fixup()
