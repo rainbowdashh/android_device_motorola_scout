@@ -932,9 +932,6 @@ vendor/lib64/hw/android.hardware.audio.effect@7.0-impl.so
 vendor/lib64/hw/android.hardware.audio.effect@6.0-impl.so
 vendor/etc/audio_effects.xml
 
-# USB
-vendor/etc/init/hw/init.mt6878.usb.rc
-
 # Fingerprint HAL
 vendor/bin/hw/android.hardware.biometrics.fingerprint-service-jv
 vendor/bin/hw/android.hardware.biometrics.fingerprint-service.goodix
