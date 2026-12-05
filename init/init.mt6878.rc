@@ -747,8 +747,6 @@ on boot
     chown system system /sys/class/leds/green/trigger
     chown system system /sys/class/leds/blue/trigger
 
-    chown system system /sys/class/leds/vibrator/trigger
-    write /sys/class/leds/vibrator/trigger "transient"
     chown system system /sys/class/leds/vibrator/activate
     chown system system /sys/class/leds/vibrator/brightness
     chown system system /sys/class/leds/vibrator/duration
