@@ -373,8 +373,8 @@ vendor.usb.vid=0x0E8D
 vendor.usb.controller=11201000.usb0
 
 # WiFi
-ro.vendor.wlan.chrdev=wmt_chrdev_wifi
-ro.vendor.wlan.gen=gen4m_6893
+ro.vendor.wlan.chrdev=wmt_chrdev_wifi_connac2
+ro.vendor.wlan.gen=gen4m_6878
 wifi.supplicant_scan_interval=120
 
 # Zygote
