@@ -40,7 +40,9 @@ PRODUCT_PACKAGES += \
     update_verifier
 
 # Audio
-PRODUCT_PACKAGES += android.hardware.audio.service.mediatek
+PRODUCT_PACKAGES += \
+    android.hardware.audio.service.mediatek \
+    hwservicemanager
 
 $(call soong_config_set_bool,android_hardware_audio,skip_speaker_layout_channel_mask_field,true)
 PRODUCT_PACKAGES += \
