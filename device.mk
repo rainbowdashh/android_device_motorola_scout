@@ -337,6 +337,12 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     vendor.lineage.touch-service.motorola
 
+SCOUT_TOUCH_FIRMWARE := EPH86XX_fw.bin focaltech_ts_fw_boe.bin focaltech_ts_fw_csot.bin \
+    goodix_cfg_group.bin goodix_firmware.bin tianma_goodix_cfg_group.bin tianma_goodix_firmware.bin
+
+PRODUCT_COPY_FILES += $(foreach fw,$(SCOUT_TOUCH_FIRMWARE),\
+    vendor/motorola/scout/proprietary/vendor/firmware/$(fw):$(TARGET_COPY_OUT_VENDOR_RAMDISK)/lib/firmware/$(fw))
+
 $(call soong_config_set, MOTOROLA_TOUCH, HIGH_TOUCH_POLLING_PATH, /sys/class/touchscreen/primary/interpolation)
 
 # USB

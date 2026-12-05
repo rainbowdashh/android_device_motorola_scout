@@ -863,6 +863,15 @@ vendor/lib64/libwifinvramdata.so
 vendor/lib64/libwpa_client.so
 vendor/lib64/vendor.mediatek.hardware.netdagent-V1-ndk.so
 
+# Touch firmware
+vendor/firmware/EPH86XX_fw.bin
+vendor/firmware/focaltech_ts_fw_boe.bin
+vendor/firmware/focaltech_ts_fw_csot.bin
+vendor/firmware/goodix_cfg_group.bin
+vendor/firmware/goodix_firmware.bin
+vendor/firmware/tianma_goodix_cfg_group.bin
+vendor/firmware/tianma_goodix_firmware.bin
+
 # WiFi (Firmware)
 vendor/firmware/txpowerctrl.cfg
 vendor/firmware/wifi.cfg

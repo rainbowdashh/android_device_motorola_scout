@@ -78,9 +78,21 @@ BOARD_VENDOR_KERNEL_MODULES_LOAD := $(strip $(shell cat $(TARGET_KERNEL_DIR)/ven
 BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD := $(strip $(shell cat $(TARGET_KERNEL_DIR)/vendor_ramdisk.modules.load))
 BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := $(strip $(shell cat $(TARGET_KERNEL_DIR)/vendor_ramdisk.modules.load.recovery))
 
+SCOUT_RECOVERY_TOUCH_MODULES := \
+    mmi_info.ko \
+    mmi_relay.ko \
+    sensors_class.ko \
+    touchscreen_u_mmi.ko \
+    goodix_brl_u_mmi.ko \
+    focaltech_touch_v3_u_mmi.ko \
+    eswin_riv_u_mmi.ko
+
+BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD += $(SCOUT_RECOVERY_TOUCH_MODULES)
+
 BOARD_SYSTEM_KERNEL_MODULES := $(wildcard $(TARGET_KERNEL_DIR)/system_dlkm/*.ko)
 BOARD_VENDOR_KERNEL_MODULES := $(wildcard $(TARGET_KERNEL_DIR)/vendor_dlkm/*.ko)
-BOARD_VENDOR_RAMDISK_KERNEL_MODULES := $(wildcard $(TARGET_KERNEL_DIR)/vendor_ramdisk/*.ko)
+BOARD_VENDOR_RAMDISK_KERNEL_MODULES := $(wildcard $(TARGET_KERNEL_DIR)/vendor_ramdisk/*.ko) \
+    $(addprefix $(TARGET_KERNEL_DIR)/vendor_dlkm/,$(SCOUT_RECOVERY_TOUCH_MODULES))
 
 BOARD_MKBOOTIMG_ARGS += \
     --dtb_offset $(BOARD_TAGS_OFFSET) \
